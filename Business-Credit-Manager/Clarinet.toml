@@ -1,0 +1,19 @@
+[project]
+name = 'Business-Credit-Manager'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.Business-Credit-Chain]
+path = 'contracts/Business-Credit-Chain.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
